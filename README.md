@@ -600,8 +600,6 @@ principle = "Ship it · Measure it · Make it reliable"
   <!-- Hugging Face -->
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="58" height="58" alt="Hugging Face" />
 
-  <!-- Ollama -->
-  ![Ollama](https://img.shields.io/badge/Ollama-black?style=for-the-badge)
 
   <!-- OpenCV -->
   <img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="58" height="58" alt="OpenCV" />
@@ -671,7 +669,6 @@ principle = "Ship it · Measure it · Make it reliable"
 <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents">
 <img src="https://img.shields.io/badge/MCP-FF6F61?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-![Ollama](https://img.shields.io/badge/Ollama-black?style=for-the-badge)
 </p>
 
 <p align="center">
