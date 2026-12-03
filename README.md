@@ -105,8 +105,6 @@ flowchart LR
   <a href="https://shield-essay-35599266.figma.site/" target="_blank">
 <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-00D4FF?style=for-the-badge&logo=figma&logoColor=black" alt="Portfolio" />
 </a>
-<a [![Profile Views](https://komarev.com/ghpvc/?username=sunil2004-tech&style=for-the-badge&color=blueviolet)](https://github.com/sunil2004-tech) />
-</a>
 </p>
 
 
