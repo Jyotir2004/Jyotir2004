@@ -1072,6 +1072,21 @@ Worked on data analysis and visualisation using **Python** and **Excel**.
 
 ---
 
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sunil2004-tech&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunil2004-tech&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=sunil2004-tech&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
 <p align="center">⭐ Thanks for visiting my profile!</p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:0A0A0A&height=100&section=footer" width="100%" alt="Footer Wave" />
 </p>
